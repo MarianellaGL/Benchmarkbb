@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "date": "2026-04-06T00:35:45.468Z",
+    "platform": "win32",
+    "node": "v22.17.0",
+    "runs": 2
+  },
+  "ecosystem": [
+    {
+      "runner": "Jest",
+      "version": "30.3.0",
+      "disco (MB)": "0.00",
+      "deps directas": 4,
+      "deps internas": 0
+    },
+    {
+      "runner": "Vitest",
+      "version": "4.1.2",
+      "disco (MB)": "0.05",
+      "deps directas": 20,
+      "deps internas": 0
+    },
+    {
+      "runner": "Bugsbasters",
+      "version": "0.3.0",
+      "disco (MB)": "0.01",
+      "deps directas": 2,
+      "deps internas": 0
+    }
+  ],
+  "coldStart": [
+    {
+      "runner": "Jest",
+      "tiempo (ms)": "36650",
+      "exito": "SI"
+    },
+    {
+      "runner": "Vitest",
+      "tiempo (ms)": "103769",
+      "exito": "SI"
+    },
+    {
+      "runner": "Bugsbasters",
+      "tiempo (ms)": "15356",
+      "exito": "SI"
+    }
+  ],
+  "performance": [
+    {
+      "runner": "Jest",
+      "min (ms)": "28743",
+      "max (ms)": "29674",
+      "mediana (ms)": "29208",
+      "promedio (ms)": "29208",
+      "stddev (ms)": "465",
+      "exitos": "2/2"
+    },
+    {
+      "runner": "Vitest",
+      "min (ms)": "75360",
+      "max (ms)": "95328",
+      "mediana (ms)": "85344",
+      "promedio (ms)": "85344",
+      "stddev (ms)": "9984",
+      "exitos": "2/2"
+    },
+    {
+      "runner": "Bugsbasters",
+      "min (ms)": "19819",
+      "max (ms)": "20183",
+      "mediana (ms)": "20001",
+      "promedio (ms)": "20001",
+      "stddev (ms)": "182",
+      "exitos": "2/2"
+    }
+  ],
+  "memory": [
+    {
+      "runner": "Jest",
+      "RSS delta (MB)": "error",
+      "Heap delta (MB)": "error"
+    },
+    {
+      "runner": "Vitest",
+      "RSS delta (MB)": "error",
+      "Heap delta (MB)": "error"
+    },
+    {
+      "runner": "Bugsbasters",
+      "RSS delta (MB)": "error",
+      "Heap delta (MB)": "error"
+    }
+  ],
+  "failDetection": [
+    {
+      "runner": "Jest",
+      "detecto fallo": "SI",
+      "exit code": 1,
+      "tiempo (ms)": "12450"
+    },
+    {
+      "runner": "Vitest",
+      "detecto fallo": "SI",
+      "exit code": 1,
+      "tiempo (ms)": "11567"
+    },
+    {
+      "runner": "Bugsbasters",
+      "detecto fallo": "SI",
+      "exit code": 1,
+      "tiempo (ms)": "672"
+    }
+  ],
+  "scorecard": [
+    {
+      "runner": "Jest",
+      "velocidad": "86",
+      "tamanio": "100",
+      "fiabilidad": "100",
+      "estabilidad": "100",
+      "SCORE TOTAL": "94"
+    },
+    {
+      "runner": "Vitest",
+      "velocidad": "0",
+      "tamanio": "0",
+      "fiabilidad": "100",
+      "estabilidad": "100",
+      "SCORE TOTAL": "40"
+    },
+    {
+      "runner": "Bugsbasters",
+      "velocidad": "100",
+      "tamanio": "80",
+      "fiabilidad": "100",
+      "estabilidad": "100",
+      "SCORE TOTAL": "96"
+    }
+  ]
+}

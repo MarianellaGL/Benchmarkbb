@@ -1,0 +1,20 @@
+{
+  "name": "bencharmk-bb",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "jest": "^30.3.0",
+    "vitest": "^4.1.2"
+  },
+  "dependencies": {
+    "bugsbasters": "^0.3.0"
+  }
+}
