@@ -1,6 +1,6 @@
 {
   "meta": {
-    "date": "2026-04-06T00:35:45.468Z",
+    "date": "2026-04-06T01:27:22.187Z",
     "platform": "win32",
     "node": "v22.17.0",
     "runs": 2
@@ -9,132 +9,259 @@
     {
       "runner": "Jest",
       "version": "30.3.0",
-      "disco (MB)": "0.00",
-      "deps directas": 4,
-      "deps internas": 0
+      "installSizeMB": "26.64",
+      "directDeps": 4,
+      "totalPackages": 250
     },
     {
       "runner": "Vitest",
       "version": "4.1.2",
-      "disco (MB)": "0.05",
-      "deps directas": 20,
-      "deps internas": 0
+      "installSizeMB": "7.72",
+      "directDeps": 20,
+      "totalPackages": 42
     },
     {
       "runner": "Bugsbasters",
       "version": "0.3.0",
-      "disco (MB)": "0.01",
-      "deps directas": 2,
-      "deps internas": 0
+      "installSizeMB": "5.92",
+      "directDeps": 2,
+      "totalPackages": 34
     }
   ],
+  "npmData": {
+    "Jest": {
+      "weeklyDownloads": 43485180,
+      "totalVersions": 377,
+      "firstPublish": "2012-02-22",
+      "lastPublish": "2026-03-10",
+      "license": "MIT"
+    },
+    "Vitest": {
+      "weeklyDownloads": 42991676,
+      "totalVersions": 459,
+      "firstPublish": "2021-12-03",
+      "lastPublish": "2026-03-26",
+      "license": "MIT"
+    },
+    "Bugsbasters": {
+      "weeklyDownloads": 0,
+      "totalVersions": 6,
+      "firstPublish": "2026-04-05",
+      "lastPublish": "2026-04-06",
+      "license": "MIT"
+    }
+  },
   "coldStart": [
     {
       "runner": "Jest",
-      "tiempo (ms)": "36650",
-      "exito": "SI"
+      "timeMs": 18116.2965,
+      "success": true
     },
     {
       "runner": "Vitest",
-      "tiempo (ms)": "103769",
-      "exito": "SI"
+      "timeMs": 29838.8751,
+      "success": true
     },
     {
       "runner": "Bugsbasters",
-      "tiempo (ms)": "15356",
-      "exito": "SI"
+      "timeMs": 2657.1369,
+      "success": true
     }
   ],
-  "performance": [
-    {
-      "runner": "Jest",
-      "min (ms)": "28743",
-      "max (ms)": "29674",
-      "mediana (ms)": "29208",
-      "promedio (ms)": "29208",
-      "stddev (ms)": "465",
-      "exitos": "2/2"
+  "performance": {
+    "Jest": {
+      "times": [
+        17618.9346,
+        13486.5358
+      ],
+      "min": 13486.5358,
+      "max": 17618.9346,
+      "median": 15552.7352,
+      "avg": 15552.7352,
+      "stddev": 2066.1994000000004,
+      "successRate": 1
     },
-    {
-      "runner": "Vitest",
-      "min (ms)": "75360",
-      "max (ms)": "95328",
-      "mediana (ms)": "85344",
-      "promedio (ms)": "85344",
-      "stddev (ms)": "9984",
-      "exitos": "2/2"
+    "Vitest": {
+      "times": [
+        28006.3403,
+        32400.2195
+      ],
+      "min": 28006.3403,
+      "max": 32400.2195,
+      "median": 30203.2799,
+      "avg": 30203.2799,
+      "stddev": 2196.9395999999997,
+      "successRate": 1
     },
-    {
-      "runner": "Bugsbasters",
-      "min (ms)": "19819",
-      "max (ms)": "20183",
-      "mediana (ms)": "20001",
-      "promedio (ms)": "20001",
-      "stddev (ms)": "182",
-      "exitos": "2/2"
+    "Bugsbasters": {
+      "times": [
+        2279.9096,
+        2539.7755
+      ],
+      "min": 2279.9096,
+      "max": 2539.7755,
+      "median": 2409.8425500000003,
+      "avg": 2409.8425500000003,
+      "stddev": 129.93295000000012,
+      "successRate": 1
     }
-  ],
-  "memory": [
-    {
-      "runner": "Jest",
-      "RSS delta (MB)": "error",
-      "Heap delta (MB)": "error"
+  },
+  "scalability": {
+    "trivial": {
+      "count": 100,
+      "results": {
+        "Jest": {
+          "timeMs": 11555.8293,
+          "msPerTest": 115.55829299999999,
+          "success": true
+        },
+        "Vitest": {
+          "timeMs": 11077.8747,
+          "msPerTest": 110.77874700000001,
+          "success": true
+        },
+        "Bugsbasters": {
+          "timeMs": 504.5727,
+          "msPerTest": 5.045727,
+          "success": true
+        }
+      }
     },
-    {
-      "runner": "Vitest",
-      "RSS delta (MB)": "error",
-      "Heap delta (MB)": "error"
+    "async": {
+      "count": 100,
+      "results": {
+        "Jest": {
+          "timeMs": 8179.2457,
+          "msPerTest": 81.792457,
+          "success": true
+        },
+        "Vitest": {
+          "timeMs": 9675.6668,
+          "msPerTest": 96.756668,
+          "success": true
+        },
+        "Bugsbasters": {
+          "timeMs": 1721.3073,
+          "msPerTest": 17.213072999999998,
+          "success": true
+        }
+      }
     },
-    {
-      "runner": "Bugsbasters",
-      "RSS delta (MB)": "error",
-      "Heap delta (MB)": "error"
+    "heavy": {
+      "count": 100,
+      "results": {
+        "Jest": {
+          "timeMs": 7205.0916,
+          "msPerTest": 72.050916,
+          "success": true
+        },
+        "Vitest": {
+          "timeMs": 10208.6811,
+          "msPerTest": 102.086811,
+          "success": true
+        },
+        "Bugsbasters": {
+          "timeMs": 367.4299,
+          "msPerTest": 3.6742989999999995,
+          "success": true
+        }
+      }
     }
-  ],
+  },
   "failDetection": [
     {
       "runner": "Jest",
-      "detecto fallo": "SI",
-      "exit code": 1,
-      "tiempo (ms)": "12450"
+      "detected": true,
+      "exitCode": 1,
+      "timeMs": 5616.3898
     },
     {
       "runner": "Vitest",
-      "detecto fallo": "SI",
-      "exit code": 1,
-      "tiempo (ms)": "11567"
+      "detected": true,
+      "exitCode": 1,
+      "timeMs": 2551.6079
     },
     {
       "runner": "Bugsbasters",
-      "detecto fallo": "SI",
-      "exit code": 1,
-      "tiempo (ms)": "672"
+      "detected": true,
+      "exitCode": 1,
+      "timeMs": 195.0212
     }
   ],
+  "features": {
+    "Jest": {
+      "typescript": true,
+      "esm": true,
+      "coverage": true,
+      "watch": true,
+      "mocking": true,
+      "snapshots": true,
+      "parallel": true,
+      "plugins": true,
+      "ciIntegration": true,
+      "htmlReporter": true
+    },
+    "Vitest": {
+      "typescript": true,
+      "esm": true,
+      "coverage": true,
+      "watch": true,
+      "mocking": true,
+      "snapshots": true,
+      "parallel": true,
+      "plugins": true,
+      "ciIntegration": true,
+      "htmlReporter": true
+    },
+    "Bugsbasters": {
+      "typescript": false,
+      "esm": false,
+      "coverage": true,
+      "watch": true,
+      "mocking": true,
+      "snapshots": true,
+      "parallel": true,
+      "plugins": false,
+      "ciIntegration": true,
+      "htmlReporter": true
+    }
+  },
   "scorecard": [
     {
       "runner": "Jest",
-      "velocidad": "86",
-      "tamanio": "100",
-      "fiabilidad": "100",
-      "estabilidad": "100",
-      "SCORE TOTAL": "94"
+      "velocidad": 53,
+      "coldStart": 43,
+      "tamanio": 0,
+      "dependencias": 0,
+      "fiabilidad": 100,
+      "estabilidad": 100,
+      "madurez": 100,
+      "features": 100,
+      "total": 78
     },
     {
       "runner": "Vitest",
-      "velocidad": "0",
-      "tamanio": "0",
-      "fiabilidad": "100",
-      "estabilidad": "100",
-      "SCORE TOTAL": "40"
+      "velocidad": 0,
+      "coldStart": 0,
+      "tamanio": 91,
+      "dependencias": 96,
+      "fiabilidad": 100,
+      "estabilidad": 100,
+      "madurez": 99,
+      "features": 100,
+      "total": 74
     },
     {
       "runner": "Bugsbasters",
-      "velocidad": "100",
-      "tamanio": "80",
-      "fiabilidad": "100",
-      "estabilidad": "100",
-      "SCORE TOTAL": "96"
+      "velocidad": 100,
+      "coldStart": 100,
+      "tamanio": 100,
+      "dependencias": 100,
+      "fiabilidad": 100,
+      "estabilidad": 100,
+      "madurez": 0,
+      "features": 0,
+      "total": 60
     }
   ]
 }
